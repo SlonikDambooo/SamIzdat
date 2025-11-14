@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="style.css">
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог</title>
+</head>
+<body>
+    <h2>Каталог изданий</h2>
+    <table>
+        <tr>
+            <th>Автор</th>
+            <th>Название</th>
+            <th>Стоимость</th>
+            <th>Купить</th>
+        </tr>
+        <tr>
+            <td>Mr Abomination</td>
+            <td>Лучше, чем ничего</td>
+            <td>1499 руб.</td>
+            <td><button class="buy-btn" onclick="addToCart(1499)">Купить</button></td>
+        </tr>
+        <tr>
+            <td>Mr Abomination</td>
+            <td>Око дьявола</td>
+            <td>1399 руб.</td>
+            <td><button class="buy-btn" onclick="addToCart(1399)">Купить</button></td>
+        </tr>
+    </table>
+
+    <div class="total" id="totalAmount">
+        Итого: 0 руб.
+    </div>
+
+    <script>
+        let total = 0;
+
+        function addToCart(price) {
+            total += price;
+            updateTotalDisplay();
+        }
+
+        function updateTotalDisplay() {
+            const totalElement = document.getElementById('totalAmount');
+            totalElement.textContent = `Итого: ${total} руб.`;
+        }
+
+        // Функция для сброса корзины (можно добавить кнопку сброса)
+        function resetCart() {
+            total = 0;
+            updateTotalDisplay();
+        }
+    </script>
+</body>
+</html>

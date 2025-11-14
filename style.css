@@ -1,0 +1,36 @@
+/* Основные стили для издательства "СамИздаюсь" */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f4f0; /* Светло-коричневый фон */
+    color: #5d4037; /* Темно-коричневый цвет текста */
+}
+
+h1 {
+    color: #e65100; /* Темно-оранжевый для заголовка */
+    border-bottom: 2px solid #ff9800; /* Оранжевая линия под заголовком */
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #e65100; /* Темно-оранжевый для заголовка */
+    border-bottom: 2px solid #ff9800; /* Оранжевая линия под заголовком */
+    padding-bottom: 8px;
+}
+
+
+p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Дополнительные стили для контента */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(139, 69, 19, 0.1); /* Коричневая тень */
